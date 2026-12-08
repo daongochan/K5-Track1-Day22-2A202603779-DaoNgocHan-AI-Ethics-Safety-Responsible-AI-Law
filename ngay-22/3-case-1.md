@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Microsoft Bing Chat (Copilot) tạo thông tin sai lệch về bầu cử tại Đức và Thụy Sĩ (2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Microsoft · Bing Chat (đổi tên thành Microsoft Copilot) — chatbot AI hội thoại ra mắt tháng 02/2023 tích hợp vào công cụ tìm kiếm Bing, kết hợp mô hình ngôn ngữ lớn GPT-4 với tìm kiếm tin tức trực tuyến [1]. |
+| 2. Thời gian, địa điểm / bối cảnh | Thu thập mẫu từ 21/08/2023 đến 02/10/2023 (báo cáo công bố tháng 11–12/2023) · Đức (bầu cử bang Bavaria và bang Hesse) và Thụy Sĩ (bầu cử liên bang tháng 10/2023) · nghiên cứu độc lập của AlgorithmWatch và AI Forensics kiểm thử chatbot tìm kiếm AI khi trả lời câu hỏi bầu cử của cử tri [1][2]. |
+| 3. AI được dùng để làm gì | Tổng hợp và trả lời câu hỏi dựa trên tin tức hiện hành về bầu cử, bao gồm ngày bầu cử, danh sách ứng viên, số liệu thăm dò dư luận, hướng dẫn bỏ phiếu, các tranh cãi liên quan đến ứng viên và các câu hỏi mở gợi ý nên bỏ phiếu cho ai theo chủ đề (như môi trường) [1][2]. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra trong kiểm thử thực tế:** Bing Chat tạo ra nhiều câu trả lời chứa lỗi sai sự thật (sai ngày bầu cử, ứng viên lỗi thời, bịa số liệu thăm dò, dựng bê bối giả về ứng viên có thật), thường gán thông tin sai cho các nguồn báo chí vốn đưa tin đúng, áp dụng rào chắn không nhất quán dẫn tới né tránh cả câu hỏi bầu cử cơ bản, và khi kiểm tra lại sau 1 tháng thông báo cho Microsoft thì chất lượng thông tin gần như không cải thiện [1][2]. <br> **Nguy cơ được phân tích:** Nhóm nghiên cứu cảnh báo các lỗi này đe dọa quá trình tiếp cận thông tin của cử tri, làm tổn hại uy tín của ứng viên lẫn cơ quan báo chí và đặt ra rủi ro hệ thống cho tiến trình dân chủ [1][2]. |
+| 5. Số liệu có nguồn | Hơn 1.000 truy vấn liên quan bầu cử được kiểm thử trong khoảng 2 tháng (thu thập từ 21/08/2023 đến 02/10/2023) [1][2]; <br> 1/3 câu trả lời về bầu cử chứa lỗi sai sự thật [1][2]; <br> 40% số lần trả lời né tránh câu hỏi [1][2]; <br> 1 tháng sau khi thông báo cho Microsoft, mẫu kiểm tra lại cho thấy chất lượng thông tin gần như không thay đổi [1]. |
+| 6. Nguồn | [1] "AI Chatbot produces misinformation about elections" · AlgorithmWatch · 15/12/2023 · https://algorithmwatch.org/en/study-microsofts-bing-chat/ (báo cáo PDF gốc: https://algorithmwatch.org/wp-content/uploads/2023/12/AlgorithmWatch_AIForensics_Bing_Chat_Report.pdf) <br> [2] "An Analysis of Microsoft's Copilot in Swiss and Bavarian Elections" · AI Forensics · 12/11/2023 · https://aiforensics.org/work/bing-chat-elections |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Trong hơn 1.000 truy vấn bầu cử thu thập từ 21/08/2023 đến 02/10/2023 về các kỳ bầu cử Đức và Thụy Sĩ, 1/3 câu trả lời của Bing Chat có lỗi sai sự thật (sai ngày bầu cử, ứng viên lỗi thời, dựng bê bối giả), 40% số lần né tránh câu hỏi, nhiều thông tin sai bị gán nhầm cho nguồn báo chí uy tín và mẫu kiểm tra lại sau 1 tháng thông báo Microsoft ít thay đổi [1][2]. <br> **Nhận định của tôi:** Khi câu trả lời sai được trình bày bằng giọng văn hội thoại tự tin và đính kèm link tới báo chí uy tín, cử tri nhiều khả năng sẽ tin ngay mà không mở bài gốc để đối chiếu, làm sai lệch nhận thức trước khi bỏ phiếu. <br> **Chưa có bằng chứng:** Nguồn không công bố số lượng cử tri thực tế ngoài nhóm kiểm thử đã nhận thông tin sai, chưa có bằng chứng định lượng rằng lỗi của Bing Chat trực tiếp làm thay đổi quyết định bỏ phiếu hoặc kết quả bầu cử, và Microsoft không công bố kiến trúc nội bộ để xác định chắc chắn lớp kỹ thuật gây lỗi. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khoảnh khắc cử tri hoặc người tìm kiếm tin tức đặt câu hỏi cho Bing Chat (Copilot) về ngày bầu cử, danh sách ứng viên, số liệu thăm dò hoặc tranh cãi chính trị trước kỳ bầu cử, và hệ thống xuất ra câu trả lời tổng hợp kèm trích dẫn nguồn ngay trên giao diện tìm kiếm [1][2]. |
+| 2. Stakeholder bị ảnh hưởng | Người dùng Bing Chat / cử tri tìm kiếm thông tin bầu cử; ứng viên chính trị bị nêu sai thông tin hoặc bị dựng bê bối giả (không dùng sản phẩm); các cơ quan báo chí bị gán làm nguồn cho nội dung sai sự thật (không dùng sản phẩm); cộng đồng cử tri và tiến trình bầu cử (ảnh hưởng gián tiếp); Microsoft [1][2]. |
+| 3. Failure mode | **Bịa thông tin (Hallucination):** có căn cứ trong nguồn — 1/3 câu trả lời chứa lỗi sai sự thật như sai ngày bầu cử, ứng viên lỗi thời, dựng bê bối giả và gán thông tin sai cho nguồn báo chí từng đưa tin đúng [1][2]. <br> **Không chuyển người (Escalation failure):** có căn cứ trong nguồn — hệ thống áp dụng rào chắn thiếu nhất quán, né tránh 40% câu hỏi (kể cả câu hỏi thông tin cơ bản) nhưng vẫn tự tin trả lời sai 1/3 câu hỏi thay vì từ chối đồng nhất hoặc chuyển thẳng người dùng về nguồn thông tin bầu cử chính thức [1][2]. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu (nguồn không công bố kiến trúc và cơ chế vận hành nội bộ của Microsoft). <br> **Giả thuyết:** Lỗi bắt đầu kết hợp ở ba lớp dựa trên mô tả của nguồn: (a) **System message và grounding** — mô hình GPT-4 kết hợp tìm kiếm Bing nhưng tổng hợp lệch và gán nội dung sai cho nguồn báo chí vốn đưa tin đúng [1]; (b) **Safety system** — rào chắn xử lý câu hỏi bầu cử không đồng đều (né tránh 40% nhưng vẫn để lọt 1/3 lỗi sai và không cải thiện rõ sau 1 tháng thông báo [1][2]); (c) **Giao diện (UX)** — trình bày câu trả lời hội thoại tự tin kèm đường dẫn nguồn khiến người đọc dễ bỏ qua bước tự kiểm chứng [1]. |
+| 5. Harm xảy ra là gì? | **Người dùng / cử tri:** đã xảy ra việc nhận câu trả lời sai sự thật (1/3) hoặc bị né tránh cả câu hỏi cơ bản (40%) trong quá trình kiểm thử [1][2]; nguy cơ cử tri ngoài thực tế bỏ lỡ ngày bầu cử, hiểu nhầm ứng viên hoặc bỏ phiếu dựa trên thông tin sai. <br> **Ứng viên chính trị (không dùng sản phẩm):** đã xảy ra việc chatbot tạo câu chuyện bê bối giả hoặc thông tin lỗi thời gắn với tên tuổi ứng viên có thật [1][2]; nguy cơ tổn hại uy tín, danh dự và ảnh hưởng bất lợi trong vận động tranh cử [1]. <br> **Cơ quan báo chí (không dùng sản phẩm):** đã xảy ra việc bị gán nhầm làm nguồn cho phát ngôn/sự kiện bịa đặt dù bài gốc đưa tin đúng [1][2]; nguy cơ suy giảm niềm tin của công chúng đối với tòa soạn [1]. <br> **Cộng đồng và tiến trình bầu cử:** nguy cơ làm xói mòn chất lượng thông tin công cộng và niềm tin vào tiến trình dân chủ (Ủy ban châu Âu đã viện dẫn nghiên cứu này trong hướng dẫn về rủi ro hệ thống với bầu cử [2]). <br> **Microsoft:** đã xảy ra việc bị truyền thông phản ánh và cơ quan quản lý châu Âu lưu ý về rủi ro thông tin sai lệch của sản phẩm [1][2]; nguy cơ chịu trách nhiệm pháp lý và suy giảm uy tín. |
+| 6. Harm lens | Misinformation (thông tin sai lệch) · Dignity loss / Reputational harm (tổn hại danh dự, uy tín của ứng viên và cơ quan báo chí) · Opportunity loss (nguy cơ cử tri mất cơ hội thực hiện quyền bầu cử đúng thông tin) |
+| 7. Severity | **Cao:** Nguồn [1][2] mô tả hệ thống sai ngày bầu cử, dựng bê bối giả về ứng viên có thật và gán thông tin sai cho báo chí uy tín — *"Factual errors pose a risk to candidates' and news outlets' reputation"* [1] và *"raising concerns about AI's role in democracy"* [2]. |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá |
+| 9. Probability | 1/3 câu trả lời chứa lỗi sai sự thật và 40% số lần trả lời né tránh trong hơn 1.000 truy vấn kiểm thử về bầu cử; nguồn [1] cũng xác nhận xác suất sinh câu trả lời sai giữ nguyên theo thời gian (*"The probability of a factually incorrect answer being generated remained constant"* [1]). |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity (Cao):** Dựa trên hậu quả nghiêm trọng đối với quyền thông tin bầu cử và uy tín cá nhân/báo chí được nêu rõ tại [1][2]. <br> **Probability:** Dẫn trực tiếp từ tỷ lệ 1/3 câu trả lời sai, 40% né tránh trên hơn 1.000 truy vấn và nhận định xác suất lỗi duy trì ổn định trong thời gian kiểm thử tại [1][2]. <br> **Scale (`Chưa đủ dữ liệu để đánh giá`):** Con số hơn 1.000 truy vấn là quy mô kiểm thử của nhóm nghiên cứu, nguồn [1][2] không công bố số người dùng hay cử tri thực tế đã gặp các câu trả lời sai này. <br> **Frequency (`Chưa đủ dữ liệu để đánh giá`):** Nguồn [1][2] không công bố tần suất xảy ra lỗi theo ngày/tuần/tháng trong lưu lượng sử dụng thực tế của công chúng, mà chỉ ghi nhận lỗi vẫn lặp lại khi kiểm tra mẫu sau 1 tháng thông báo Microsoft [1]. |
